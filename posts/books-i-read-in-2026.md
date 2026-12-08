@@ -39,15 +39,18 @@ Below is the list of books I read in 2026 (with a star if I have read them befor
 - Mario J. Rizzo and Glen Whitman, *Escaping Paternalism: Rationality, Behavioral Economics, and Public Policy*
 - Andrew Ross Sorkin, *1929: Inside the Greatest Crash in Wall Street History*
 - Gary Rivlin, *AI Valley: Microsoft, Google, and the Trillion-Dollar Race to Cash In on Artificial Intelligence*
+- Eric So, *The Collision: What AI Does to Us*
 - Brad Stulberg, *The Way of Excellence*
 - Eric Topol, *Super Agers: An Evidence-Based Approach to Longevity*
 - Stephen Witt, *The Thinking Machine: Jensen Huang, Nvidia, and the World's Most Coveted Microchip*
 
 *Fiction*
 
+- Douglas Adams, *The Hitchhiker's Guide to the Galaxy*\*
 - Samuel Butler, *Erewhon, or Over the Range*
 - C. Robert Cargill, *Sea of Rust*
 - C. Robert Cargill, *Day Zero*
+- C. Robert Cargill, *All the Ash We Leave Behind*
 - Becky Chambers, *The long way to a small, angry planet*
 - Becky Chambers, *A closed and common orbit*
 - Becky Chambers, *A Psalm for the Wind-Built*
